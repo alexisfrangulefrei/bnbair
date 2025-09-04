@@ -1,0 +1,29 @@
+.card-container {
+  position: relative; 
+  border-radius: 8px; 
+  width: 360px; 
+  height: 360px; 
+  margin-top: 20px; 
+  margin-bottom: 20px; 
+  overflow: hidden;
+
+  img {
+    border-radius: 8px; object-fit: cover; width: 100%; height: 100%;
+    transition: transform 220ms ease;
+    transform: scale(1);
+
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+
+  span {
+    position: absolute; 
+    bottom: 10px; 
+    left: 10px; 
+    background-color: lightgray; 
+    color: black; 
+    padding: 8px; 
+    border-radius: 10px;
+  }
+}

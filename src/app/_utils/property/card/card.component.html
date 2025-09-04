@@ -1,0 +1,6 @@
+<a [routerLink]="['/property', property()?.id]">
+    <div class="card-container">
+        <img [src]="property()?.cover" [alt]="property()?.title">
+        <span>{{ property()?.title }}</span>
+    </div>
+</a>

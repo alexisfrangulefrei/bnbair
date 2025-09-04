@@ -1,0 +1,41 @@
+<div class="property-container">
+    <div class="property-image-container">
+        <button class="carousel-arrow left" (click)="prevImage()" *ngIf="(property.pictures?.length || 0) > 1">
+            <img src="/arrow.svg" alt="previous">
+        </button>
+        <img [src]="(property.pictures && property.pictures.length ? property.pictures[currentIndex] : property.cover)" [alt]="property.title">
+        <button class="carousel-arrow right" (click)="nextImage()" *ngIf="(property.pictures?.length || 0) > 1">
+            <img src="/arrow.svg" alt="next">
+        </button>
+    </div>
+    <div class="property-presentation-profile-container">
+        <div class="property-presentation-container">
+            <span>{{ property.title }}</span>
+            <span>{{ property.location }}</span>
+        </div>
+        <div class="property-profile-container">
+            <span>{{ property.host.name }}</span>
+            <img [src]="property.host.picture" [alt]="property.host.name">
+        </div>
+    </div>
+    <div class="property-tags-stars-container">
+        <div class="property-tags-container ">
+            <span class="tag" *ngFor="let tag of property.tags">{{ tag }}</span>
+        </div>
+        <div class="property-stars-container">
+            <span class="star" *ngFor="let i of [1,2,3,4,5]" [class.active]="i <= (+property.rating)" [class.inactive]="i > (+property.rating)" aria-hidden="true"></span>
+        </div>
+    </div>
+    <div class="property-details-container">
+        <details>
+            <summary>Description</summary>
+            <p>{{ property.description }}</p>
+        </details>
+        <details>
+            <summary>Équipements</summary>
+            <ul>
+                <li *ngFor="let equip of property.equipments">{{ equip }}</li>
+            </ul>
+        </details>
+    </div>
+</div>

@@ -1,0 +1,30 @@
+.error-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 60px; 
+    margin-bottom: 60px; 
+    gap: 60px;
+
+    span {
+        color: #FF6060;
+        text-align: center;
+
+        &:nth-child(1) {
+            font-size: 288px;
+            font-weight: 700;
+        }
+
+        &:nth-child(2) {
+            font-size: 36px;
+        }
+    }
+
+    a {
+        color: black;
+        font-size: 18px;
+    }
+}

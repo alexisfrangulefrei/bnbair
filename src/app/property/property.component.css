@@ -1,0 +1,176 @@
+.property-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 60px; 
+    margin-bottom: 60px;
+    gap: 26px;
+
+    .property-image-container {
+        height: 415px;
+        width: 100%;
+        border-radius: 25px;
+        position: relative;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 25px;
+        }
+
+        .carousel-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .carousel-arrow.left {
+            left: 16px;
+            transform: translateY(-50%) rotate(180deg);
+        }
+
+        .carousel-arrow.right {
+            right: 16px;
+            transform: translateY(-50%);
+        }
+    }
+
+    .property-presentation-profile-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+
+        .property-presentation-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            gap: 8px;
+
+            span:nth-child(1) {
+                color: #FF6060;
+                font-size: 36px;
+            }
+
+            span:nth-child(2) {
+                color: black;
+                font-size: 18px;
+            }
+        }
+    
+        .property-profile-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+
+            span {
+                color: #FF6060;
+                font-size: 18px;
+                text-align: right;
+            }
+
+            img {
+                height: 64px;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+        }
+    }
+
+    .property-tags-stars-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+
+        .property-tags-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: start;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            text-align: center;
+            max-height: 120px;
+            overflow: auto;
+
+            .tag {
+                width: 115px;
+                background-color: #FF6060;
+                border-radius: 10px;
+                color: white;
+                font-weight: 700;
+                font-size: 14px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+        }
+    
+        .property-stars-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            height: 36px;
+            
+            .star {
+                width: 24px;
+                height: 24px;
+                display: inline-block;
+                background: #E3E3E3;
+                clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            }
+
+            .star.active {
+                background: #FF6060;
+            }
+
+            .star.inactive {
+                background: #E3E3E3;
+                opacity: 0.4;
+            }
+        }
+    }
+
+    .property-details-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: start;
+        width: 100%;
+        gap: 16px;
+
+        details {
+            width: 85%;
+
+            summary {
+                border-radius: 5px;
+                background-color: #FF6060;
+                color: white;
+                padding-left: 15px;
+                padding-right: 20px;
+                padding-bottom: 10px;
+                padding-top: 10px;
+                font-weight: 700;
+                font-size: 24px;
+            }
+        }
+    }
+}
